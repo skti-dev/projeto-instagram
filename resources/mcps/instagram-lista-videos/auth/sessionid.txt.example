@@ -1,0 +1,15 @@
+Cole AQUI o valor do cookie "sessionid" da sua conta logada no Instagram e
+renomeie este arquivo para "sessionid.txt" (sem .example).
+
+Como obter o cookie (navegador já logado em instagram.com):
+  1. Abra o DevTools (F12).
+  2. Aba "Application" (Chrome/Edge) ou "Storage" (Firefox).
+  3. Cookies -> https://www.instagram.com
+  4. Copie o valor da linha "sessionid".
+
+Pode colar só o valor (ex.: 12345%3Aabcdef%3A...) ou a forma "sessionid=12345%3A...".
+
+ATENÇÃO:
+  - Esse cookie É a sua sessão logada. Trate como senha.
+  - O arquivo sessionid.txt está no .gitignore e nunca é versionado.
+  - Para revogar, basta sair (logout) da conta no navegador.

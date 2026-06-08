@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(timeout 90 node cli.js natgeo --delay=1500 --max-paginas=3)",
+      "Bash(curl -s -o /dev/null -w \"web_profile_info HTTP %{http_code}\\\\n\" -H \"x-ig-app-id: 936619743392459\" -H \"User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/121.0.0.0 Safari/537.36\" \"https://www.instagram.com/api/v1/users/web_profile_info/?username=instagram\")",
+      "Bash(timeout 120 node cli.js skti.z --delay=2500 --max-paginas=3)",
+      "Bash(IG_SESSIONID=123%3Afake%3Avalue node --input-type=module -e ' *)",
+      "Bash(IG_SESSIONID=sessionid=123%3Afake node --input-type=module -e ' *)",
+      "Bash(npx playwright *)",
+      "Bash(timeout 180 node cli.js skti.z --metodo=browser --delay=2000)",
+      "Bash(node cli.js skti.z --metodo=browser --delay=1500)",
+      "PowerShell($p = Get-Process node -ErrorAction SilentlyContinue; if \\($p\\) { \"node rodando: $\\($p.Count\\) processo\\(s\\)\" } else { \"nenhum node rodando \\(coleta terminou\\)\" }; Test-Path \"resources\\\\videos\\\\skti.z\\\\lista.csv\")",
+      "Bash(timeout 15 node resources/mcps/instagram-lista-videos/index.js)",
+      "Bash(python -c 'import sys,json *)",
+      "Bash(timeout 8 node -e \"import\\('./resources/mcps/instagram-lista-videos/diagnostico.js'\\).catch\\(e=>{console.error\\('ERRO',e.message\\);process.exit\\(1\\)}\\)\")",
+      "mcp__instagram-lista-videos__listar_videos_instagram",
+      "Bash(python -c ' *)",
+      "Bash(node cli.js ../../videos/skti.z/lista.csv 3)",
+      "Bash(cd 'c:/Users/User/Desktop/Projects/projeto-instagram/resources/videos/skti.z' && rm -f *.mp4 && echo \"--- tipos no CSV skti.z ---\" && cat lista.csv | cut -d',' -f1,2,7)",
+      "mcp__instagram-top-videos-download__baixar_top_videos_instagram",
+      "Bash(rm \"resources/videos/aurea.jpeg/lista.csv\" \"resources/videos/___zanin/lista.csv\"; echo \"deleted\")",
+      "Bash(npm -v)",
+      "Bash(node -e \"import\\('./src/config.js'\\).then\\(m=>{const c=m.obterConfig\\(\\); console.log\\('.env:', m.CAMINHO_ENV\\); console.log\\('chave carregada:', c.apiKey? 'sim \\('+c.apiKey.slice\\(0,7\\)+'...\\)':'nao', '| modelo:', c.modelo\\);}\\).catch\\(e=>console.log\\('ERRO:', e.message.split\\('\\\\n'\\)[0]\\)\\)\")",
+      "Bash(node cli.js \"../../videos/skti.z\" --idioma pt)",
+      "Bash(find resources *)",
+      "Bash(ls resources/templates)",
+      "Bash(ls .claude/skills)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\User\\Desktop\\Projects\\projeto-instagram",
+      "c:\\Users\\User\\Desktop\\Projects\\projeto-instagram\\resources\\videos\\aurea.jpeg"
+    ]
+  }
+}

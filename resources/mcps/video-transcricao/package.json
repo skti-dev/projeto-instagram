@@ -1,0 +1,25 @@
+{
+  "name": "video-transcricao",
+  "version": "1.0.0",
+  "description": "MCP que recebe arquivos de vídeo (um arquivo ou uma pasta inteira), extrai o áudio de forma portável (ffmpeg embutido), e gera a transcrição do texto falado usando a API da OpenAI. A transcrição é salva como .txt limpo ao lado de cada vídeo. Vídeos já transcritos são pulados (com opção de forçar) e erros em um vídeo não interrompem os demais.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "video-transcricao": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "transcrever": "node cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "openai": "^4.67.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

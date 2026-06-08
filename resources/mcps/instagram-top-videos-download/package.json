@@ -1,0 +1,21 @@
+{
+  "name": "instagram-top-videos-download",
+  "version": "1.0.0",
+  "description": "MCP que lê o CSV de vídeos de uma conta do Instagram, ordena pelos mais curtidos e baixa os N vídeos com mais curtidas resolvendo a URL .mp4 via GraphQL público (sem login).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "instagram-top-videos-download": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "baixar": "node cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

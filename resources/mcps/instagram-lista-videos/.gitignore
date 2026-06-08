@@ -1,0 +1,6 @@
+node_modules/
+*.log
+
+# Segredos — NUNCA versionar a sessão do Instagram
+auth/sessionid.txt
+.env

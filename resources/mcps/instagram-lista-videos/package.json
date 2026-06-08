@@ -1,0 +1,22 @@
+{
+  "name": "instagram-lista-videos",
+  "version": "1.0.0",
+  "description": "MCP que coleta todos os vídeos públicos de uma conta do Instagram (com visualizações e curtidas) e salva em CSV ordenado do mais novo para o mais antigo.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "instagram-lista-videos": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "coletar": "node cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "playwright": "^1.60.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
